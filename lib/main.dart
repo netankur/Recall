@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'app.dart';
+import 'core/services/notification_service.dart';
+import 'data/local/local_storage_service.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await LocalStorageService.instance.init();
+  await NotificationService.instance.init();
+  runApp(
+    const ProviderScope(
+      child: RecallApp(),
+    ),
+  );
+  // Request notification permission safely after the first frame renders.
+  WidgetsBinding.instance.addPostFrameCallback((_) {
+    NotificationService.instance.requestPermissions();
+  });
+}
