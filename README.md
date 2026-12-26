@@ -33,7 +33,7 @@ Everything stays safely on your phone and works completely offline. No account, 
 ### 📅 Calendar & Reminders
 - View your month at a glance with highlighted reminder dates.
 - Schedule reminders with a date, time, description, and optional linked note.
-- Get reminder notifications with quick **Mark Clear** and **Reschedule** buttons right from the notification shade.
+- Get reminder notifications.
 
 ### 📤 Share & Export as PDF
 - Share any note, checklist, or link directly to other apps.
